@@ -1,4 +1,4 @@
-# Welcome to the DigiBP_Cheddar wiki!
+Welcome to the DigiBP_Cheddar wiki!
 
 
 # Volkan Titel
