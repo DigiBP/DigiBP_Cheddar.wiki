@@ -1,9 +1,9 @@
 Welcome to the DigiBP_Cheddar wiki!
 
 
-# **Tenant damage report process:**
+# **Tenant damage report process**
 
-## **AS-IS Process - Tenant damage report**
+## **AS-IS Process - Tenant damage report:**
 
 In the following, the current as-is process for the tenant damage report is described. In the existing process, the property owner, tenant, property manager and various maintenance service partners are involved. The process starts as soon as the property manager receives the tenant damage report from the tenant. After receiving the tenant damage report, the property manager's first task is to record and categorize this request in the system. As soon as this is done, the property manager prepares a request for offer to various maintenance service partners. Once the maintenance service partners have received the request for offer from the property manager and subsequently submitted an offer, the property manager processes the offers received and classifies them according to the amount.
 
