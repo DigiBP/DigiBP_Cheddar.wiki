@@ -21,7 +21,7 @@ The following columns were deleted from the original json-file-data in order to 
 -	removalTime
 -	rootProcessInstanceId
 
-![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/ProcessMining/CSV-Columns-to-Clean.png)
+![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/ProcessMining/CSV-Columns-toClean.png)
 
 This left us with the condensed activity history containing only the relevant columns for analysis: 
 -	id
@@ -40,9 +40,20 @@ This left us with the condensed activity history containing only the relevant co
 
 This data structure with the remaining activity log data was then imported into ProM 6.9 to first map it into a XES file that then could be analyzed with the software. 
 
+First step of import: 
+![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/ProcessMining/ProM-Config1.png)
+Second step of import: 
+![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/ProcessMining/ProM-Config1.png)
+
+This left us with an overview over the total traces in the log. Please note that there are only 10 traces documented which were just test-process-executions anyway. 
+![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/ProcessMining/LogOverview.png)
+
+
 ## Analytics Scenarios from retrieved application event logs
 The following analytics scenarios are defined to analyze process performance with the retrieved activity log information: 
 -	Duration of each manual Task to identify the most time-consuming tasks for optimization activities according to the pareto principle
 -	Workload distribution among the various assignees
 -	We identify three main process patterns: Small tenant damage – highly automated / Medium tenant damage – decision on improvement made in-house / large tenant damage – decision on improvement made externally. Therefore, we can analyze each of the three typical process flows if they were followed exactly (by count of typical number of executed tasks and deviation)
 -	Additionally, we analyze the distribution of the cases according to the activity logs (how many followed the small tenant damage / medium tenant damage pattern /large tenant damage pattern)
+
+For an overview, a visualization is made which process task is followed by which task and how many traces per "lane" was documented in the log: 
