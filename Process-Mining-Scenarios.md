@@ -56,5 +56,10 @@ The following analytics scenarios are defined to analyze process performance wit
 -	We identify three main process patterns: Small tenant damage – highly automated / Medium tenant damage – decision on improvement made in-house / large tenant damage – decision on improvement made externally. Therefore, we can analyze each of the three typical process flows if they were followed exactly (by count of typical number of executed tasks and deviation)
 -	Additionally, we analyze the distribution of the cases according to the activity logs (how many followed the small tenant damage / medium tenant damage pattern /large tenant damage pattern)
 
+Please note that this was just an exploration of possibilities rather than an extensive process mining approach to introduce radical new findings to redesign the process from scratch.
+
 For an overview, a visualization is made which process task is followed by which task and how many traces per "lane" was documented in the log: 
 ![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/ProcessMining/ProcMining.png)
+
+## Conclusion
+This was just a quick glance on what could be extracted from the process history activity log and what to expect and what's not easily reachable. Of course, for an analysis with a good foundation many process traces would be needed and also from a productive environment not only based on test-process-executions. Nevertheless it offers good insights without having too much to worry about what to capture and what not since Camunda captures this data automatically in the background.
