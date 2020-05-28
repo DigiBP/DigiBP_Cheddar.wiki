@@ -4,7 +4,10 @@ First the access to the raw event logs from Camunda needs to be set up and then 
 For our group Cheddar the access to the full history log is provided under the following link: 
 https://digibp-cheddar.herokuapp.com/rest/history/activity-instance
 
-The download and storage of the JSON file is straight forward with Firefox browser. Afterwards, we converted the retrieved activity log with an online JSON (to XLSX) to CSV converter that resulted in a raw csv activity log file. The cleaning of the file focused only on the processDefinitionKey "TDR-ToBe-V1" as our main processes. All the external processes that are involved in this process model are not included into the process mining scenario since these are out of our direct influence to take optimization actions if we discover optimization potential with our process mining approach. 
+The download and storage of the JSON file is straight forward with Firefox browser. The following is the access site to the camunda activity history log: 
+
+
+Afterwards, we converted the retrieved activity log with an online JSON (to XLSX) to CSV converter that resulted in a raw csv activity log file. The cleaning of the file focused only on the processDefinitionKey "TDR-ToBe-V1" as our main processes. All the external processes that are involved in this process model are not included into the process mining scenario since these are out of our direct influence to take optimization actions if we discover optimization potential with our process mining approach. 
 
 The following columns were deleted from the original json-file-data in order to eliminate unnecessary data pooling: 
 -	parentActivityInstanceId
