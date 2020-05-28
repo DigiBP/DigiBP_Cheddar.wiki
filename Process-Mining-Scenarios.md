@@ -21,7 +21,7 @@ The following columns were deleted from the original json-file-data in order to 
 -	removalTime
 -	rootProcessInstanceId
 
-![](https://github.com/DigiBP/DigiBP_Cheddar/tree/master/DocuScreenshots/ProcessMining/CSV-Columns-to-Clean.png)
+![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/ProcessMining/CSV-Columns-to-Clean.png)
 
 This left us with the condensed activity history containing only the relevant columns for analysis: 
 -	id
@@ -36,7 +36,7 @@ This left us with the condensed activity history containing only the relevant co
 -	canceled
 -	completeScope
 
-![](https://github.com/DigiBP/DigiBP_Cheddar/tree/master/DocuScreenshots/ProcessMining/CSV-cleaned.png)
+![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/ProcessMining/CSV-cleaned.png)
 
 This data structure with the remaining activity log data was then imported into ProM 6.9 to first map it into a XES file that then could be analyzed with the software. 
 
