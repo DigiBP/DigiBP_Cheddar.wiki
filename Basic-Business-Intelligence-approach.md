@@ -21,3 +21,6 @@ If we see that in general, all the invoices match the proposed amounts but for o
 
 Example: 
 ![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/GoogleSheetDatabase/GoogleSheetEntries-amounts.png)
+
+## Conclusion about basic business intelligence
+To sum up this approach is different than the approach to just take the logs that are already recorded by Camunda by default. Here we are able to design the data we are interested into the process and can also record relevant information spanning over multiple tasks. Also these actively recorded data allows for very case specific analysis to answer any given request for data driven knowledge. This approach consumes a bit more effort upfront but we think that in the long run this data is giving deep and relevant insights that distinguishes it from the activity log approach. Of course a combination of both approaches is best since with the actively captured data we are only able to see the actively designed scenarios. In comparison, with the history activity log we are able to discover patterns not expected beforehand and therefore could not actively be implemented. 
