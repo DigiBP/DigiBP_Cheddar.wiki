@@ -8,7 +8,7 @@ There we record additional information about process execution times not per tas
 -	Order placed Datetime of the damage report
 -	Invoice received Datetime of the damage report
 
-Example: 
+Example - please note that we have only date-entries where we actually placed an order. The absence of any information in these specific columns mean that we finished the process without placing an order (offer was not satisfying for example): 
 ![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/GoogleSheetDatabase/GoogleSheetEntries-timestamps.png)
 
 With this additional information we can precisely and adequately analyze how time consuming our process is from the initial report to the order placement of an external maintenance service provider. This is a more generalized timespan that we can optimize and that has a perceived impact on the overall process execution performance also for the tenant itself. 
