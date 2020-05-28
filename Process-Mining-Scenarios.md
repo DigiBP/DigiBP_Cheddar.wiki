@@ -57,4 +57,4 @@ The following analytics scenarios are defined to analyze process performance wit
 -	Additionally, we analyze the distribution of the cases according to the activity logs (how many followed the small tenant damage / medium tenant damage pattern /large tenant damage pattern)
 
 For an overview, a visualization is made which process task is followed by which task and how many traces per "lane" was documented in the log: 
-![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/ProcessMining/ProcMining.pdf)
+![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/ProcessMining/ProcMining.png)
