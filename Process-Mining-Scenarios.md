@@ -10,7 +10,7 @@ The following columns were deleted from the original json-file-data in order to 
 -	parentActivityInstanceId
 -	activityId
 -	processDefinitionId
--	processInstanceId
+-	executionId
 -	taskId
 -	calledProcessInstanceId
 -	calledCaseInstanceId
@@ -24,7 +24,7 @@ This left us with the condensed activity history containing only the relevant co
 -	activityName
 -	activityType
 -	processDefinitionKey
--	executionId
+-	processInstanceId
 -	assignee
 -	startTime
 -	endTime
