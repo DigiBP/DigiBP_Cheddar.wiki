@@ -5,7 +5,7 @@ For our group Cheddar the access to the full history log is provided under the f
 https://digibp-cheddar.herokuapp.com/rest/history/activity-instance
 
 The download and storage of the JSON file is straight forward with Firefox browser. The following is the access site to the camunda activity history log: 
-![](https://github.com/DigiBP/DigiBP_Cheddar/tree/master/DocuScreenshots/ProcessMining/JSON-RAW.png)
+![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/ProcessMining/JSON-RAW.png)
 
 Afterwards, we converted the retrieved activity log with an online JSON (to XLSX) to CSV converter that resulted in a raw csv activity log file. The cleaning of the file focused only on the processDefinitionKey "TDR-ToBe-V1" as our main processes. Also not that only completed process instances are available in the history log and now running processes are included in the data set. All the external processes that are involved in this process model are not included into the process mining scenario as well since these are out of our direct influence to take optimization actions if we discover optimization potential with our process mining approach. 
 
