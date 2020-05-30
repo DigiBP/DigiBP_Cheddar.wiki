@@ -3,6 +3,8 @@ To make the current process more efficient and improve it, there are some potent
 ![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/Potential_of_digitalisation_1.PNG)
 
 ## Input Tenant Damage Report:
+At the beginning of the process, the input of tenant with the damage report could be automated with the help of integration services in order to manage the input (damage report) from the tenant in more efficient and faster way. In the next step, the tenant damage report could be recorded in a digital form. Once the tenant damage report is recorded in a digital form, this would be categorized by using a decision table. With that, the idea is in the next process step to send automatic request for small issues and a manual request of a bigger issue is in place.
+
 
 
 
