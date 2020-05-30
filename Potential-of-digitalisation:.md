@@ -1,4 +1,9 @@
-To make the current process more efficient and improve it, there are some potential of digitalisation which can be considered. In order to optimize the current process, it would be possible, on the one hand, to use tools that make it possible to digitally manage data within a database and to make it accessible and editable at any time and in any location. With reference to our current process, the tenant would report the damage in a database which leads so safe time and also be faster. Furthermore with this, there would be no risk of losing data and the communication channel would be much more efficient and faster.
+# Ways of digitisation:
+To make the current process more efficient and improve it, there are some potential of digitalisation which can be considered. In order to optimize the current process it would be possible to use digital forms, decision tables and different kind of possibilities for various integrations. 
+![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/Potential_of_digitalisation_1.PNG)
+
+
+on the one hand, to use tools that make it possible to digitally manage data within a database and to make it accessible and editable at any time and in any location. With reference to our current process, the tenant would report the damage in a database which leads so safe time and also be faster. Furthermore with this, there would be no risk of losing data and the communication channel would be much more efficient and faster.
 
 Also the request for offer from the property manager to various maintenance service providers could be send automatically for the small issues, only bigger issues should requested manually. Within this process step, there would be also a potential to let the service partner fill out the form where very low assumed acceptance is in place. In addition to this, within the current process, there is also another possibility where a specific process step could be automated. Once the order is finished by the service maintenance provider, the invoice could also be processed automatically.
 
