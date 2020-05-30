@@ -1,4 +1,4 @@
-# Ways of digitisation:
+## Ways of digitisation:
 To make the current process more efficient and improve it, there are some potential of digitalisation which can be considered. In order to optimize the current process it would be possible to use digital forms, decision tables and different kind of possibilities for various integrations. 
 ![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/Potential_of_digitalisation_1.PNG)
 
