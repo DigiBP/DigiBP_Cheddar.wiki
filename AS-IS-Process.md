@@ -8,7 +8,7 @@ In the following AS-IS process for the tenant damage report, there are the follo
 
 # Input Tenant Damage Report:
 The process starts as soon as the property manager receives the tenant damage report from the tenant. After receiving the tenant damage report, the property manager's first task is to record and categorize this request in the system. As soon as this is done, the property manager prepares a request for offer to various maintenance service partners. Once the maintenance service partners have received the request for offer from the property manager and subsequently submitted an offer, the property manager processes the offers received and classifies them according to the amount.
-![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/AS_IS_Process_1.PNG)
+![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/AS_IS_Process_1_1.PNG)
 
 # Amount of initial offer ≤ CHF 1000:
 If the offer received is up to CHF 1000, the order is placed. As soon as the order is finished by the maintenance service provider, the property manager get informed by the maintenance service provider who in turn notifies the tenant with a fixed deadline about when the damaged is going to be fixed. Once the damage has been fixed by the maintenance service provider, he prepares an invoice and hands it over to the property manager. The tenant is then requested by the property manager to pay the invoice and has also two weeks the possibility to give a feedback about the damage process and to evaluate it. Having received the invoice from the tenant, the property manager processes the invoice and authorizes the payment.
