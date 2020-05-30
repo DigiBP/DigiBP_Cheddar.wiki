@@ -7,7 +7,11 @@ At the beginning of the process, the input of tenant with the damage report coul
 ![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/Potential_of_digitalisation_2.PNG)
 
 ## Amount of offer ≥ CHF 5000 or < CHF 5000:
-After offers have been received from the various service partners, they are processed and compared. Then the decision table would also be used, on the one hand, to decide whether the amount of the offer is greater than or equal to CHF 5000 or less than CHF 5000 and, on the other hand, whether the order should be placed or not. As soon as the order is finished, the decision can be made by the decision table, if the tenant needs to be notified. When the invoice has been processed in the next step and the problem has been solved, the decision whether the payment should be authorised or not can be made again on the basis of the decision table. 
+After offers have been received from the various service partners, they are processed and compared. Then the decision table would also be used, on the one hand, to decide whether the amount of the offer is greater than or equal to CHF 5000 or less than CHF 5000 and, on the other hand, whether the order should be placed or not. As soon as the order is finished, the decision can be made by the decision table, if the tenant needs to be notified. 
+![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/Potential_of_digitalisation_3.PNG)
+
+
+When the invoice has been processed in the next step and the problem has been solved, the decision whether the payment should be authorised or not can be made again on the basis of the decision table. 
 
 
 In summary, the mentioned digital potentials would make it possible to digitally manage data within a database and to make it accessible and editable at any time and in any location. Furthermore with this, there would be no risk of losing data and the communication channel would be much more efficient and faster. 
