@@ -25,3 +25,6 @@ After this has happened, we are asked for our home address. After we have entere
 In the last step, you will be asked for the name of the claimant and afterwards the Google Assistant will collect all the necessary information to process the claim. 
 ![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/TO_BE_Process_7.PNG)
 
+After the personal assistant has received all the necessary information, it thanks you for reporting the damage via online. In addition, the question from the assistant as well as the corresponding answers from the damage report appear as an overview. 
+![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/TO_BE_Process_7_1.PNG)
+
