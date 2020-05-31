@@ -1,5 +1,3 @@
-# AS-IS Process - Tenant damage report:
-
 In the following AS-IS process for the tenant damage report, there are the following process participants:
 * Property Owner
 * Tenant
