@@ -10,3 +10,18 @@ In the following, the to-be process is simulated using various tools. The proces
 First of all, the Google Assistant asks what type of damage report of the tenant is concerned. In our example, "electrician" is entered as the keyword. 
 ![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/TO_BE_Process_2.PNG)
 
+Now we are asked by the Google Assistant what type of applicator is broken. Here we enter "light" as a keyword.
+![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/TO_BE_Process_3.PNG)
+
+In the next step of the process, we inform the Google Assistant that our existing case is urgent.
+![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/TO_BE_Process_4.PNG)
+
+Next, we are required to assess the amount of the damage. Here we enter "CHF 500" as the estimated amount of the existing damage. 
+![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/TO_BE_Process_5.PNG)
+
+After this has happened, we are asked for our home address. After we have entered the address completely, we will be guided to the next step. 
+![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/TO_BE_Process_6.PNG)
+
+In the last step, you will be asked for the name of the claimant and afterwards the Google Assistant will collect all the necessary information to process the claim. 
+![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/TO_BE_Process_7.PNG)
+
