@@ -1,2 +1,2 @@
-# Current situation:
+### Current situation:
 Nowadays it often happens, that the tenant of an apartment often reports damage that has occurred in the apartment. However, many tenants complain that the process of repairing the damage takes too long and the damage can only be repaired after many activities have been carried out. 
