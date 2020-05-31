@@ -3,6 +3,7 @@ In the TO-BE process, the potentials of digitisation are now used to optimise th
 
 ///Screenshot TO-BE Process overview///
 
+### Google Assistant:
 In the following, the to-be process is simulated using various tools. The process is triggered by the Google Assistant, which is an intelligent personal assistant that receives and processes both spoken and typed natural language. In this example a natural language is entered. 
 ![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/TO_BE_Process_1.PNG)
 
