@@ -14,11 +14,3 @@ When the invoice is automatically processed with the digital form in the next st
 ![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/Potential_of_digitalisation_4.PNG)
 
 In summary, the mentioned digital potentials would make it possible to digitally manage data within a database and to make it accessible and editable at any time and in any location. Furthermore with this, there would be no risk of losing data and the communication channel would be much more efficient and faster. 
-
-
-
-
-
-Also the request for offer from the property manager to various maintenance service providers could be send automatically for the small issues, only bigger issues should requested manually. Within this process step, there would be also a potential to let the service partner fill out the form where very low assumed acceptance is in place. In addition to this, within the current process, there is also another possibility where a specific process step could be automated. Once the order is finished by the service maintenance provider, the invoice could also be processed automatically.
-
-On the other hand, a decision table could be used which indicates a course action to be taken for each value or combination of values of one or more variables or parameters. That means, with the decision table the tenant damage report could be categorised automatically. So if the amount of initial offer is more than 1,000 swiss francs, a request for a second offer would be triggered automatically, otherwise this step would be skipped and the order would be already automatically in place. The decision table would help on the one hand side the property manager to decide a notification with deadline to the tenant needs to be send and on the other hand side to decide of the payment needs to be authorized once the process is invoiced and the initial problem is solved.
