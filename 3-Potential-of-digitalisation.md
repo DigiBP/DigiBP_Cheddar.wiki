@@ -1,5 +1,5 @@
-## Ways of digitisation:
-To make the current process more efficient and improve it, there are some potential of digitalisation which can be considered. In order to optimize the current process it would be possible to use digital forms, decision tables and different kind of possibilities for various integrations. 
+## Ways of digitization:
+To make the current process more efficient and improve it, there are some potential of digitization which can be considered. In order to optimize the current process it would be possible to use digital forms, decision tables and different kind of possibilities for various integrations. 
 ![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/Potential_of_digitalisation_1.PNG)
 
 ## Input Tenant Damage Report:
@@ -10,7 +10,7 @@ At the beginning of the process, the input of tenant with the damage report coul
 After offers have been received from the various service partners, they are processed and compared. Then the decision table would also be used, on the one hand, to decide whether the amount of the offer is greater than or equal to CHF 5000 or less than CHF 5000 and, on the other hand, whether the order should be placed or not. As soon as the order is finished, the decision can be made by the decision table, if the tenant needs to be notified. 
 ![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/Potential_of_digitalisation_3.PNG)
 
-When the invoice is automatically processed with the digital form in the next step and the problem has been solved, the decision whether the payment should be authorised or not can be made again on the basis of the decision table.
+When the invoice is automatically processed with the digital form in the next step and the problem has been solved, the decision whether the payment should be authorized or not can be made again on the basis of the decision table.
 ![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/Potential_of_digitalisation_4.PNG)
 
 In summary, the mentioned digital potentials would make it possible to digitally manage data within a database and to make it accessible and editable at any time and in any location. Furthermore with this, there would be no risk of losing data and the communication channel would be much more efficient and faster. 
