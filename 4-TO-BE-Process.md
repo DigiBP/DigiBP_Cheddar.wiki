@@ -1,4 +1,4 @@
-In the TO-BE process, the potentials of digitisation are now used to optimise the existing process and to automate it in certain parts.
+In the TO-BE process, the potentials of digitization are now used to optimize the existing process and to automate it in certain parts.
 
 ///Screenshot TO-BE Process overview///
 
@@ -29,7 +29,7 @@ In the last step, you will be asked for the name of the claimant and afterwards 
 After the personal assistant has received all the necessary information, it thanks you for reporting the damage via online. In addition, the question from the assistant as well as the corresponding answers from the damage report appear as an overview. 
 ![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/TO_BE_Process_7_1.PNG)
 
-Once the Google Assistant has received all the necessary information, it sends the responses from the claimant to the Webhooks. Then a row is written in GoogleSheets and a Damage ID, i.e. Damage-ID-29 is created. Afterwards, an HTTP request is made and the Communda is started. 
+Once the Google Assistant has received all the necessary information, it sends the responses from the claimant to the Webhooks. Then a row is written in GoogleSheets and a Damage ID, i.e. Damage-ID-29 is created. Afterwards, an HTTP request is made and the Cammunda is started. 
 ![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/TO_BE_Process_1_1.PNG)
 
 ![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/TO_BE_Process_8.PNG)
