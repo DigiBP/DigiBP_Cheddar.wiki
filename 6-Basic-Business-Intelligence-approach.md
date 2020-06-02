@@ -11,7 +11,7 @@ There we record additional information about process execution times not per tas
 Example - please note that we have only date-entries where we actually placed an order. The absence of any information in these specific columns mean that we finished the process without placing an order (offer was not satisfying for example): 
 ![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/GoogleSheetDatabase/GoogleSheetEntries-timestamps.png)
 
-With this additional information we can precisely and adequately analyze how time consuming our process is from the initial report to the order placement of an external maintenance service provider. This is a more generalized timespan that we can optimize and that has a perceived impact on the overall process execution performance also for the tenant itself. 
+With this additional information we can precisely and adequately analyze how time consuming our process is from the initial report to the order placement of an external maintenance service provider. This is a more generalized time-span that we can optimize and that has a perceived impact on the overall process execution performance also for the tenant itself. 
 
 With order placed to invoice received we can analyze – in combination with the requested service provider – how its general availability is and how fast our partners are in performing the maintenance tasks and closing the cases. The case closed for the maintenance partner is considered at the moment we receive the invoice. This information also provides leverage for bargaining with our maintenance partners and helps our tenants as well as property owners be helped more efficiently. 
 
