@@ -1,4 +1,4 @@
-Welcome to the DigiBP Group Cheddars Wiki!
+Welcome to the DigiBP Group Cheddar's Wiki!
 
 Here you can find all the relevant documentation about the digitization of the tenant damage report process of a medium property management company. 
 
