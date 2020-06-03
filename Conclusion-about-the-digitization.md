@@ -1,0 +1,14 @@
+The new TO-BE version of the originating process has some digitization built in. For all the small damage value cases (<= CHF 1000) the process is automated wherever possible today. The sole limitations of digitization of this process flow are media breaks between the property management company and the outside process participants or meaningful decisions about the process design (e.g. Authorize payment is not automated). All the other process tasks for the small damage value cases are automated. The further assumption is that the overwhelming majority of tenant damage reports will not exceed CHF 1000 and therefore are handled in the automatized manner. A progressive estimation could be that up to 80% to 85% are small damage value cases and therefore free up the employees of the property management company to a substantial amount of time. 
+
+## Potential to use the freed up time won by digitization
+For the property management company, the freed up time can be used in multiple ways: 
+* Provide better, more accurate service in medium and high damage value process flows
+* Extend the relationship to the various property owners to provide a higher value to them
+* Reduce costs of employees if no other value adding tasks can be performed in the freed up time
+* Provide more efficient services to property owners and tenants
+
+## Additional benefits of digitized business processes
+The additional benefits of digitized business processes are enhanced transparency as well as being able to gain data driven business insights which is an effect often underestimated even today. Only for this process example the enhanced transparency leads to better workload spreading and insights through process mining described in [5 Process Mining Scenarios](https://github.com/DigiBP/DigiBP_Cheddar/wiki/5-Process-Mining-Scenarios). Furthermore, data driven business intelligence is only getting the right foundation if the core business processes are digitized since then the business is also allowed to actively capture relevant data about their business processes spanning over mutliple process tasks. This track of thought is described in more detail in [6 Basic Business Intelligence approach](https://github.com/DigiBP/DigiBP_Cheddar/wiki/6-Basic-Business-Intelligence-approach). 
+
+# Presentation video
+If you want to have again a look at our example process execution from the pitch presentation you are able to do this with the following link: [Process Demonstration Pitch Presentation](https://raw.githubusercontent.com/DigiBP/DigiBP_Cheddar/master/DocuScreenshots/ToBe/high-automation-lowDMGvalue-case.mp4)
