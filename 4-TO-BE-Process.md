@@ -1,6 +1,7 @@
-In the TO-BE process, the potentials of digitization are now used to optimize the existing process and to automate it in certain parts.
+In the TO-BE process, the potentials of digitization are now implemented to optimize the existing process and to automate it in certain parts.
 
-///Screenshot TO-BE Process overview///
+![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/ToBe/TDR-ToBe-V1-collapsed.PNG)
+
 
 ## Google Assistant:
 In the following, the to-be process is simulated using various tools. The process is triggered by the Google Assistant, which is an intelligent personal assistant that receives and processes both spoken and typed natural language. In this example a natural language is entered. 
