@@ -58,12 +58,13 @@ The second path of the parallelized flow waits for the tenant feedback if the re
 
 ![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/ToBe/Ending-Section-PlaceOrderGetFeedback-Pay.png)
 
-## Highlight of external process property owner (ProcessID PropertyOwnerDecision)
-![](propertyownerdecision)
+## Highlight of external process property owner (ProcessID "PropertyOwnerDecision")
+![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/ToBe/external-property-owner-decision.png)
+
 In the external process where the property owner makes up his decision we implemented a simulation of the property owner decision via script task. We used the script lines: 
 > accept = Math.random() >= 0.25; 
-> execution.setVariable("ProposalAccepted", accept);
-> execution.setVariable("DataTransmissionPO", true);
+execution.setVariable("ProposalAccepted", accept);
+execution.setVariable("DataTransmissionPO", true);
 
 To  set the Variable ProposalAccepted to true or false based on a probability of 75% true to 25% false. So in 3/4 of the cases the property owner would accept our proposal to proceed with the repair offer he got from the property management company. This is done intentionally on the assumption, that the property owner is more likely to accept the proposal since the property management already prepared everything - the owner needs just to approve it. 
 
@@ -71,14 +72,12 @@ Additionally, the sent back message via the intermediate message throw task also
 > ${execution.getProcessEngineServices().getRuntimeService().createMessageCorrelation("Inbound-PODRDecisionNew").setVariable("DataTransmissionPO", DataTransmissionPO).setVariable("ProposalAccepted", ProposalAccepted).correlateWithResult()}
 
 
-
-
-
 ## Description of service task place order
 The service task place order consists of the http-connector sending a HTTP Post request with the relevant payload. This request is sent to the according integromat scenario "DIGIBP - OrderConfirmation". The scenario receives the HTTP request first, then it searches in the GoogleSheet for the right DamageID and then updates this row in column I and K with the timestamp when the order got placed and the confirmed damage value. 
-![](integro Order)
+
+![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/Integromat-OrderConfirmation.png)
 
 ## Description of service task add billed amount
 This service task makes a similar update to the GoogleSheet as the previously described service task. Except for this time, the updated columns are exchanged to the columns L and M and are filled in with the corresponding information of the timestamp when the bill was processed and how high the billed amount was.
 
-![](integro Bill)
+![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/Integromat-AddBilledAmount.png)
