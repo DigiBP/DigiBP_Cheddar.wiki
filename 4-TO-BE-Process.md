@@ -1,16 +1,14 @@
-In the TO-BE process, the potentials of digitization are now implemented to optimize the existing process and to automate it in certain parts.
+In the TO-BE process, the potentials of digitization are now implemented to optimize the existing process and to automate it in certain parts. Subsequently, a brief glance at the TO-BE process, details and a better readable graphics are provided later on in this section.
 
-![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/ToBe/TDR-ToBe-V1-collapsed.PNG)
+![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/ToBe/TDR-ToBe-V1-collapsed.png)
 
 
-## Google Assistant:
-In the following, the to-be process is simulated using various tools. The process is triggered by the Google Assistant, which is an intelligent personal assistant that receives and processes both spoken and typed natural language. In this example a natural language is entered. 
+## Start of process through Google Assistant:
+The process is triggered by the Google Assistant, which is an intelligent digital personal assistant that receives and processes both spoken and typed natural language. In this example natural language is typed for documentation purposes. Multiple questions and follow up questions are used to gather all relevant information from the tenant without having an employee of the property management company being blocked on the telephone or other communications canal.
 
-### Estimate of the value of the damage is CHF 500:
-![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/TO_BE_Process_1.PNG)
-
-First of all, the Google Assistant asks what type of damage report of the tenant is concerned. In our example, "electrician" is entered as the keyword. 
-![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/TO_BE_Process_2.PNG)
+### Close look on the conversation with Google Assistant
+First of all, the Google Assistant asks what type of damage the tenant using the assistant would like to report. In our example, "electrician" is entered as the keyword. 
+![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/GoogleAssistant-Question1.PNG)
 
 Now we are asked by the Google Assistant what type of applicator is broken. Here we enter "light" as a keyword.
 ![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/TO_BE_Process_3.PNG)
