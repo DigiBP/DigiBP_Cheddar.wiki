@@ -30,21 +30,21 @@ Once the Google Assistant has received all the necessary information, it sends t
 Integromat scenario:
 ![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/TO_BE_Process_1_1.PNG)
 
-GoogleSheet "database":
+GoogleSheet mockup database:
 ![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/GoogleSheetDatabase/GoogleSheet-Database.png)
 
 ## First automatic process tasks
 In the first section of the newly digitized process the tasks are automated in a way, that for most cases (small amount of damage value according to the decision table) the request for proposal is sent automatically to the prioritized maintenance service provider per category. This is quite a profound change to the as-is manual process currently used. Ideally, the green marked section is executed automatically and the first user task is then to process the retrieved proposal since we can not guarantee that there is no media break from the outside provider offering the repair to us.
 If the amount exceeds the values per category from the decision table the request for proposal (RFP) is prepared manually since the damage value is considered high and the specific order of proposals should be definied by a human before requesting the repair offer. Nevertheless, also here the messaging is afterwards automated by the process environment.
-![](First-Section-ToBe.png)
+![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/ToBe/First-Section-ToBe.png)
 
 The referenced decision table: 
-![](Category_Decision-Table.png)
+![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/ToBe/Category_Decision-Table.png)
 
 ## XOR-Gate to get on the track of the appropriate offer approval process tasks
 The following section of the tenant damage report process offers 3 distinct process path that are automatically decided upon by the amount of the first received offer. All offers up to CHF 1000 are approved automatically and no further user task is required - the green arrows path. However, for all the other "high damage value" cases several user tasks are needed to first, request second offers from different maintenance service providers and then approve it either internally with the account manager or externally with the property owner. These process flows are distinguished by the color of the arrows (orange for the internal approval / red for the property owner approval).
 
-![](Middle-Section-Offer-Approval-Process.png)
+![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/ToBe/Middle-Section-Offer-Approval-Process.png)
 
 
 ## XOR-Gate to get on the track of ordering or preparing an incident case
@@ -53,6 +53,8 @@ Firstly, if the proposal could not be accepted - due to any reason and following
 
 The green arrows process flow deals with ordering the offer and paying the invoice as well as corresponding with the tenant to have a basic quality assurance in place. The first service tasks place order stores the details about the order (timestamp, value of order) to the according data set inside of the GoogleSheet database. Then the order is sent to the maintenance service provider to conduct the actual repair.
 As soon as the repair is finished (all the handling of setting up an appointment with the tenant etc. is handled by the maintenance service provider itself) the property management company gets notified. Upon notification of the finished repair, a message gets sent to the tenant asking if the repair is done in such a manner that the initial problem is now solved and if there are any additional comments on handling the repair of the damage.
+Now, the tasks are parallelized since we have no control over when the feedback and/or the invoice are incoming. For the invoice, as soon as it gets received it needs manual inspection at the user task process invoice. If the invoice is correct and accepted the following up service tasks is storing the timestamp and amount of invoice to the according dataset inside the GoogleSheet database. 
+The second path of the parallelized flow waits for the tenant feedback if the repair was successful. If there is any feedback within the stated 14-days waiting period, the information is processed through a user task. If there is no feedback within 2 weeks the process automatically assumes that no feedback is positive feedback and therefore completes the task assume problem solved. If there is no negative feedback from the tenant, the user task authorize payment deals with the actual approval of the financial transaction.
 
+![](https://github.com/DigiBP/DigiBP_Cheddar/blob/master/DocuScreenshots/ToBe/Ending-Section-PlaceOrderGetFeedback-Pay.png)
 
-![](Ending-Section-PlaceOrderGetFeedback-Pay.png)
